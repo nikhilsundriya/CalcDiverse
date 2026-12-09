@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Voltage Drop Calculator</title>
+</head>
+
+<body>
+    <div id="container">
+        <div id="main">
+            <div id="heading">
+                <h1>Voltage Drop Calculator</h1>
+            </div>
+
+            <div id="inputs">
+                <label for="circuit">Circuit:
+                    <select id="circuit">
+                        <option value="1ph">Single phase AC</option>
+                        <option value="3ph">Three phase AC</option>
+                        <option value="dc">DC</option>
+                    </select>
+                </label>
+
+                <label for="material">Conductor:
+                    <select id="material">
+                        <option value="cu">Copper</option>
+                        <option value="al">Aluminum</option>
+                    </select>
+                </label>
+
+                <label for="wire">Wire size (AWG):
+                    <select id="wire"></select>
+                </label>
+
+                <label for="amps">Load current (A):
+                    <input type="number" id="amps" value="20" min="0.1" step="any">
+                </label>
+
+                <label for="voltage">System voltage (V):
+                    <input type="number" id="voltage" value="240" min="1" step="any">
+                </label>
+
+                <label for="length">One-way length:
+                    <input type="number" id="length" value="100" min="0.1" step="any">
+                    <select id="lenunit">
+                        <option value="ft">ft</option>
+                        <option value="m">m</option>
+                    </select>
+                </label>
+
+                <button type="button" id="calcBtn">Calculate</button>
+            </div>
+
+            <div id="results">
+                <h2 id="vdResult">Voltage drop = —</h2>
+                <h2 id="pctResult">Drop percent = —</h2>
+                <h2 id="loadResult">Voltage at load = —</h2>
+                <h2 id="minResult">Smallest wire for &le; 3 %: —</h2>
+                <p id="note">NEC K-factor method: VD = 2 &times; K &times; I &times; L / CM (single phase, DC),
+                    &radic;3 &times; K &times; I &times; L / CM (three phase). K = 12.9 for copper, 21.2 for aluminum.</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

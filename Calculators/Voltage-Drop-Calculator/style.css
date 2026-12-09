@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lato', sans-serif;
+}
+
+#container {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(160deg, #f6d365 0%, #fda085 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+#main {
+    background-color: white;
+    width: 70%;
+    max-width: 640px;
+    border: 2px solid #b45309;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    padding-bottom: 24px;
+}
+
+#heading {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 1.5vmax;
+    margin-bottom: 1.5vmax;
+}
+
+#heading h1 {
+    font-size: 1.8em;
+    color: #333333;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+#inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 80%;
+    margin: 0 auto;
+}
+
+#inputs label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    color: #444;
+}
+
+#inputs select,
+#inputs input {
+    flex: 1;
+    padding: 8px 10px;
+    border: 1px solid #d1a054;
+    border-radius: 6px;
+    font-size: 1em;
+}
+
+#lenunit {
+    flex: 0 0 70px;
+}
+
+#inputs button {
+    margin-top: 8px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(160deg, #f6d365 0%, #fda085 100%);
+    font-size: 1.1em;
+    font-weight: 900;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+#inputs button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+}
+
+#results {
+    width: 80%;
+    margin: 24px auto 0 auto;
+    border-top: 1px dashed #d1a054;
+    padding-top: 16px;
+}
+
+#results h2 {
+    font-size: 1.05em;
+    color: #333;
+    margin: 8px 0;
+}
+
+#note {
+    margin-top: 14px;
+    font-size: 0.8em;
+    color: #777;
+    line-height: 1.4;
+}
+
+@media (max-width: 720px) {
+    #main {
+        width: 92%;
+    }
+
+    #inputs label {
+        flex-wrap: wrap;
+    }
+}
