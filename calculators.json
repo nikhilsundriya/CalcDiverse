@@ -2538,6 +2538,18 @@
         "source": "https://github.com/nikhilsundriya/CalcDiverse/tree/main/Calculators/Velocity-Acceleration-Calculator"
     },
     {
+        "title": "Voltage Drop Calculator",
+        "description": "Calculates wire voltage drop in volts and percent for single phase, three phase and DC circuits, and finds the smallest AWG wire that stays under 3%.",
+        "link": "./Calculators/Voltage-Drop-Calculator/index.html",
+        "source": "https://github.com/nikhilsundriya/CalcDiverse/tree/main/Calculators/Voltage-Drop-Calculator"
+    },
+    {
+        "title": "Voltage Drop Calculator",
+        "description": "Calculates wire voltage drop in volts and percent for single phase, three phase and DC circuits, and finds the smallest AWG wire that stays under 3%.",
+        "link": "./Calculators/Voltage-Drop-Calculator/index.html",
+        "source": "https://github.com/nikhilsundriya/CalcDiverse/tree/main/Calculators/Voltage-Drop-Calculator"
+    },
+    {
         "title": "Vowel Consonant Calculator",
         "description": "Calculates number of vowels and consonants in a given paragraph.",
         "link": "./Calculators/Vowel-Consonant-Calculator/index.html",
@@ -2618,7 +2630,7 @@
     {
         "title": "Work-Life Balance Calculator",
         "description": "Calculates the overall work-life balance by evaluating some parameters.",
-        "link": "./Calculators/Work-Life-Balance-Calculator/index.html",  
+        "link": "./Calculators/Work-Life-Balance-Calculator/index.html",
         "source": "https://github.com/nikhilsundriya/CalcDiverse/tree/main/Calculators/Work-Life-Balance-Calculator"
     },
     {
